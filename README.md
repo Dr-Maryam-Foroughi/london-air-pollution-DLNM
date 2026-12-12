@@ -121,7 +121,7 @@ repo_package/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/london-air-pollution-dlnm.git
+git clone https://github.com/Dr-Maryam-Foroughi/london-air-pollution-DLNM.git
 cd london-air-pollution-dlnm
 
 # 2. (Recommended) Create a virtual environment
