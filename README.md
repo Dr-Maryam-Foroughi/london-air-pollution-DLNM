@@ -136,7 +136,8 @@ pip install -r requirements.txt
 jupyter notebook notebooks/london_air_pollution_dlnm.ipynb
 ```
 
-> **Data note:** place `londondataset2002_2006.dta` inside `data/` (see `data/README.md`). The dataset is © its original source; a public mirror/permalink will be added to `data/README.md` when available.
+>  > **Data note:** The daily time-series data for London (2002–2006) include daily mortality counts and environmental monitors (ozone, temperature, relative humidity). This dataset is commonly used in environmental epidemiology benchmark tutorials (e.g., DLNM case studies).
+
 
 ---
 
