@@ -136,7 +136,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/london_air_pollution_dlnm.ipynb
 ```
 
->  > **Data note:** The daily time-series data for London (2002–2006) include daily mortality counts and environmental monitors (ozone, temperature, relative humidity). This dataset is commonly used in environmental epidemiology benchmark tutorials (e.g., DLNM case studies).
+>  **Data Reference:** The dataset comprises daily time-series records of ambient ozone, temperature, relative humidity, and all-cause mortality in Greater London (2002–2006). This time series is widely used as a standard benchmark dataset in environmental epidemiology literature and DLNM tutorial applications.
 
 
 ---
